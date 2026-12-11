@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/palladium-lashes/static/css/main.8309ae22.css",
-    "main.js": "/palladium-lashes/static/js/main.23371b85.js",
+    "main.css": "/palladium-lashes/static/css/main.8c4e608b.css",
+    "main.js": "/palladium-lashes/static/js/main.e4de3833.js",
     "static/js/206.24a4501a.chunk.js": "/palladium-lashes/static/js/206.24a4501a.chunk.js",
     "static/media/jpg": "/palladium-lashes/static/media/3f65f9e0a622359bef76839d182b3b9d.e013df0e3f348af7cf24.jpg",
     "static/media/bootstrap-icons.woff?": "/palladium-lashes/static/media/bootstrap-icons.7f1b72aed11d638e7d5a.woff",
@@ -9,7 +9,7 @@
     "index.html": "/palladium-lashes/index.html"
   },
   "entrypoints": [
-    "static/css/main.8309ae22.css",
-    "static/js/main.23371b85.js"
+    "static/css/main.8c4e608b.css",
+    "static/js/main.e4de3833.js"
   ]
 }
