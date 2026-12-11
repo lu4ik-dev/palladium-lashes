@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/palladium-lashes/static/css/main.f8703afb.css",
+    "main.js": "/palladium-lashes/static/js/main.e69f7198.js",
+    "static/js/206.24a4501a.chunk.js": "/palladium-lashes/static/js/206.24a4501a.chunk.js",
+    "static/media/bootstrap-icons.woff?": "/palladium-lashes/static/media/bootstrap-icons.7f1b72aed11d638e7d5a.woff",
+    "static/media/bootstrap-icons.woff2?": "/palladium-lashes/static/media/bootstrap-icons.78be1a7fd85891ea64a5.woff2",
+    "index.html": "/palladium-lashes/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.f8703afb.css",
+    "static/js/main.e69f7198.js"
+  ]
+}
